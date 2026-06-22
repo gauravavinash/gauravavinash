@@ -1,5 +1,16 @@
-## Hi there 👋
-
+## About Me
+* Aspiring Full Stack Developer
+* Computer Science Graduate
+### Skills
+* Java, SQL, HTML, CSS, Javascript
+* MySQL, Oracle, Mongodb
+* Spring Boot, Node JS, Express JS
+* Bootstrap, React JS
+### Location
+Hyderabad, Telangana
+### Profile 
+* [LinkedIn](www.linkedin.com/in/gaurav-avinash)
+* [Github](www.github.com/gauravavinash)
 <!--
 **gauravavinash/gauravavinash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
